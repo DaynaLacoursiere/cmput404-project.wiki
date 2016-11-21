@@ -5,8 +5,6 @@
 
 Endpoints not prefixed yet - use localhost/api.
 
-This documentation was edited using [Apiary](app.apiary.io).
-
 ## Questions Collection [/questions]
 
 
