@@ -1,5 +1,3 @@
-# Posts Collection
-
 Get:
  + Endpoint posts/3/comments
 
