@@ -1,1 +1,1 @@
-Welcome to the cmput404-project wiki!
+https://github.com/abramhindle/CMPUT404-project-socialdistribution/blob/master/example-article.json
