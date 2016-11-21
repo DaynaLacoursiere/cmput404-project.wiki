@@ -71,6 +71,8 @@ Get services/posts
 		]
 
 
+
+
 ### List a Post [GET]
 curl http://127.0.0.1:8000/api/posts/3
 
@@ -82,3 +84,29 @@ Get services/posts/{PostID}
 
 + Response 201 (application/json)
 
+
+
+
+### List Visible Posts [GET]
+curl http://127.0.0.1:8000/api/author/posts
+
+
++ Request (application/json)
+
+Get services/author/posts
+
+
++ Response 201 (application/json)
+
+
+
+### List all Visible Posts by an Author[GET]
+curl http://127.0.0.1:8000/api/author/posts
+
+
++ Request (application/json)
+
+service/author/{AUTHOR_ID}/posts
+
+
++ Response 201 (application/json)
