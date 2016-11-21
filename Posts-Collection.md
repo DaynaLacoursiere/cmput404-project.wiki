@@ -14,11 +14,20 @@ View post 3
 View all posts
 
 
+### List Posts Visible to Current Author [GET]
+curl http://127.0.0.1:8000/api/author/posts
+
+
++ Request (application/json)
+
+Get services/author/posts
+
+
++ Response 201 (application/json)
 
 
 
-
-### List All Posts [GET]
+### List All Posts marked Public [GET]
 curl http://127.0.0.1:8000/api/posts
 
 + Request (application/json)
@@ -72,14 +81,15 @@ Get services/posts
 
 
 
++ Response 201 (application/json)
 
-### List a Post [GET]
-curl http://127.0.0.1:8000/api/posts/3
+### List a Single Post [GET]
+curl http://127.0.0.1:8000/api/author/{AUTHOR_ID}/posts
 
 
 + Request (application/json)
 
-Get services/posts/{PostID}
+Get service/author/{AUTHOR_ID}/posts
 
 
 + Response 201 (application/json)
@@ -87,16 +97,6 @@ Get services/posts/{PostID}
 
 
 
-### List Visible Posts [GET]
-curl http://127.0.0.1:8000/api/author/posts
-
-
-+ Request (application/json)
-
-Get services/author/posts
-
-
-+ Response 201 (application/json)
 
 
 
@@ -110,3 +110,17 @@ service/author/{AUTHOR_ID}/posts
 
 
 + Response 201 (application/json)
+
+### List a Single Post [GET]
+curl http://127.0.0.1:8000/api/posts/3
+
+
++ Request (application/json)
+
+Get services/posts/{PostID}
+
+
++ Response 201 (application/json)
+
+
+
