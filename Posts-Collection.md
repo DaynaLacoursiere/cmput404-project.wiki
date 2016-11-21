@@ -1,5 +1,15 @@
 # Posts Collection
 
+Get:
++Endpoint posts/3/comments
+View comments of the post with id 3
++Endpoint posts/3
+View post 3
++Endpoint posts
+View all posts
+
+Not Yet Implemented to Spec
+
 ### List All Posts [GET]
 curl http://127.0.0.1:8000/api/posts
 
