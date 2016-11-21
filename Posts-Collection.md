@@ -20,8 +20,6 @@ View all posts
 
 
 
-Not Yet Implemented to Spec
-
 ### List All Posts [GET]
 curl http://127.0.0.1:8000/api/posts
 
