@@ -5,78 +5,54 @@
 
 Endpoints not prefixed yet - use service/api instead of service
 
-## Questions Collection [/questions]
 
-
-
-
-### List All Questions [GET]
+### Template [GET]
 
 + Response 200 (application/json)
 
         [
             {
-                "question": "Favourite programming language?",
-                "published_at": "2015-08-05T08:40:51.620Z",
+                "question": "x?",
+                "published_at": "x",
                 "choices": [
                     {
-                        "choice": "Swift",
-                        "votes": 2048
+                        "choice": "x",
+                        "votes": "x"
                     }, {
-                        "choice": "Python",
+                        "choice": "c",
                         "votes": 1024
-                    }, {
-                        "choice": "Objective-C",
-                        "votes": 512
-                    }, {
-                        "choice": "Ruby",
-                        "votes": 256
                     }
                 ]
             }
         ]
 
-### Create a New Question [POST]
+### Template [POST]
 
-You may create your own question using this action. It takes a JSON
-object containing a question and a collection of answers in the
-form of choices.
+
 
 + Request (application/json)
 
         {
-            "question": "Favourite programming language?",
-            "choices": [
-                "Swift",
-                "Python",
-                "Objective-C",
-                "Ruby"
-            ]
+            "question": "dsf?",
         }
 
 + Response 201 (application/json)
 
     + Headers
 
-            Location: /questions/2
+            Location: x
 
     + Body
 
             {
-                "question": "Favourite programming language?",
+                "question": "What is?",
                 "published_at": "2015-08-05T08:40:51.620Z",
                 "choices": [
                     {
-                        "choice": "Swift",
+                        "choice": "a",
                         "votes": 0
                     }, {
-                        "choice": "Python",
-                        "votes": 0
-                    }, {
-                        "choice": "Objective-C",
-                        "votes": 0
-                    }, {
-                        "choice": "Ruby",
+                        "choice": "b",
                         "votes": 0
                     }
                 ]
