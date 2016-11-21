@@ -2,13 +2,23 @@
 
 Get:
  + Endpoint posts/3/comments
+
 View comments of the post with id 3
 
+
  + Endpoint posts/3
+
 View post 3
 
+
  + Endpoint posts
+
 View all posts
+
+
+
+
+
 
 Not Yet Implemented to Spec
 
