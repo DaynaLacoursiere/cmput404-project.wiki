@@ -1,5 +1,3 @@
-# Posts Collection# Posts Collection
-
 Get:
  + Endpoint posts/3/comments
 
@@ -73,7 +71,7 @@ Get services/posts
 		]
 
 
-### List a Posts [GET]
+### List a Post [GET]
 curl http://127.0.0.1:8000/api/posts/3
 
 
