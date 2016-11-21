@@ -5,4 +5,5 @@ https://github.com/abramhindle/CMPUT404-project-socialdistribution/blob/master/e
 
 TODO:
 prefix url (api.squirespace.com)
+
 Friend/privacy Setting
