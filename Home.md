@@ -33,7 +33,7 @@ http://127.0.0.1:8000/api/friends/{authorid} [POST]
 
 http://127.0.0.1:8000/api/friendrequest  [POST]
 
-http://127.0.0.1:8000/api/author/posts _(Also, what would this be? All posts?)_
+http://127.0.0.1:8000/api/author/posts
 
 http://127.0.0.1:8000/api/posts/{POST_ID}/comments [POST]
 
