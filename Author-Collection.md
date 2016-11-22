@@ -54,7 +54,7 @@ GET http://service/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e
 	}
 
 
-### [GET] http://service/author/{AuthorID}/posts
+### [GET] http://service/author/posts
 
 Get posts visible to the current author.
 
@@ -64,6 +64,21 @@ curl http://127.0.0.1:8000/api/author/posts
 + Request (application/json)
 
 Get service/author/{AuthorID}/posts
+
+
++ Response 201 (application/json)
+
+
+
+
+
+### List all Visible Posts by an Author[GET]
+curl http://127.0.0.1:8000/api/author/{authorid}/posts
+
+
++ Request (application/json)
+
+service/author/{AUTHOR_ID}/posts
 
 
 + Response 201 (application/json)
