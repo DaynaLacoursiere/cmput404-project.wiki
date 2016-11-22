@@ -17,7 +17,8 @@ View all posts
 
 
 
-### List All Posts marked Public [GET]
+### [GET] http://service/posts
+List All Posts marked Public 
 curl http://127.0.0.1:8000/api/posts
 
 + Request (application/json)
@@ -73,8 +74,10 @@ Get services/posts
 
 + Response 201 (application/json)
 
-### List a Single Post [GET]
-curl http://127.0.0.1:8000/api/author/{AUTHOR_ID}/posts
+### [GET] http://service/posts/{POST_ID}
+
+List a Single Post 
+curl http://127.0.0.1:8000/api/posts/3
 
 
 + Request (application/json)
@@ -87,21 +90,9 @@ Get service/author/{AUTHOR_ID}/posts
 
 
 
+### [GET] http://service/posts/{POST_ID}/comments
 
-
-
-### List all Visible Posts by an Author[GET]
-curl http://127.0.0.1:8000/api/author/posts
-
-
-+ Request (application/json)
-
-service/author/{AUTHOR_ID}/posts
-
-
-+ Response 201 (application/json)
-
-### List a Single Post [GET]
+List a Single Post with Access to Comments
 curl http://127.0.0.1:8000/api/posts/3
 
 
@@ -113,4 +104,24 @@ Get services/posts/{PostID}
 + Response 201 (application/json)
 
 
+### [POST] http://service/posts/{POST_ID}/comments
++ Request (application/json)
 
+Post services/posts/{PostID}
+
+
++ Response 200 OK (application/json)
+
+    {
+	    "query": "addComment",
+            "success":true,
+            "message":"Comment Added"
+    }
+
++ Response 403 Forbidden (application/json)
+
+    {
+	    "query": "addComment",
+            "success":false,
+            "message":"Comment Added"
+    }
