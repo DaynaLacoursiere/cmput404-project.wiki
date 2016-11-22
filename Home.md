@@ -21,7 +21,7 @@ http://127.0.0.1:8000/api/posts/{POST_ID}/comments
 
 Unimplemented Endpoints:
 
-http://127.0.0.1:8000/api/{authorID}/posts
+http://127.0.0.1:8000/api/{authorID}/posts _(I don't think this is one of them...)_
 
 http://127.0.0.1:8000/api/friends/{authorid}
 
