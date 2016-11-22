@@ -56,6 +56,7 @@ GET http://service/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e
 
 ### [GET] http://service/author/{AuthorID}/posts
 
+Get posts visible to the current author.
 
 curl http://127.0.0.1:8000/api/author/posts
 
