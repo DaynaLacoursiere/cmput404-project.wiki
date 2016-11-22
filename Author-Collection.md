@@ -53,3 +53,16 @@ GET http://service/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e
  	 "bio": "Hi, I'm Lara"
 	}
 
+
+### [GET] http://service/author/{AuthorID}/posts
+
+
+curl http://127.0.0.1:8000/api/author/posts
+
+
++ Request (application/json)
+
+Get service/author/{AuthorID}/posts
+
+
++ Response 201 (application/json)
