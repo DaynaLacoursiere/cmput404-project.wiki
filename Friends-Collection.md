@@ -1,6 +1,9 @@
-		# a reponse if friends or not
-		# ask a service GET http://service/friends/<authorid>
-		responds with:
+### GET http://service/friends/<authorid>[GET]
+
+		a reponse if friends or not
+	+ Request (application/json)
+		ask a service GET http://service/friends/<authorid>
+	+ Response 201 (application/json)
 		{
 			"query":"friends",
 			# Array of Author UUIDs
@@ -10,11 +13,15 @@
 			]
 		}
 
+		
+### GET http://service/friends/<authorid1>/<authorid2>[GET]
+
 		# Ask if 2 authors are friends
+	+ Request (application/json)
 		# GET http://service/friends/<authorid1>/<authorid2>
 		# where authorid1 = de305d54-75b4-431b-adb2-eb6b9e546013
 		# where authorid2 = ae345d54-75b4-431b-adb2-fb6b9e547891
-		# responds with:
+	+ Response 201 (application/json)
 		{	"query":"friends",
 				# Array of Author UUIDs
 				"authors":[
@@ -25,7 +32,9 @@
 				"friends": true
 		}
 
+### POST to http://service/friends/<authorid>
 		# ask a service if anyone in the list is a friend
+	+ Request (application/json)		
 		# POST to http://service/friends/<authorid>
 		{
 			"query":"friends",
@@ -40,7 +49,7 @@
 			]
 		}
 
-		# reponds with
+	+ Response 201 (application/json)
 		{
 			"query":"friends",
 			"author":"9de17f29c12e8f97bcbbd34cc908f1baba40658e",
@@ -85,8 +94,9 @@
 		# then this returns with the generic GET http://service/posts/{POST_ID}
 
 
+### POST to http://service/friendrequest
 		# to make a friend request, POST to http://service/friendrequest
-
+	+ Request (application/json)
 		{
 			"query":"friendrequest",
 			"author": {
@@ -105,30 +115,3 @@
 		}
 
 		# to unfriend simply do it locally
-
-		# Profile API calls
-		# GET http://service/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e
-		# Enables viewing of foreign author's profiles
-		#
-		# Response
-		{
-		  "id":"9de17f29c12e8f97bcbbd34cc908f1baba40658e",
-		  "host":"http://127.0.0.1:5454/",
-		  "displayName":"Lara",
-		  "url":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
-		  "friends": [
-			{
-			  "id":"8d919f29c12e8f97bcbbd34cc908f19ab9496989",
-			  "host":"http://127.0.0.1:5454/",
-			  "displayName":"Greg",
-			  "url": "http://127.0.0.1:5454/author/8d919f29c12e8f97bcbbd34cc908f19ab9496989"
-			}
-		  ],
-
-		  # Optional attributes
-		  "githubUsername": "lara",
-		  "firstName": "Lara",
-		  "lastName": "Smith",
-		  "email": "lara@lara.com",
-		  "bio": "Hi, I'm Lara"
-		}
