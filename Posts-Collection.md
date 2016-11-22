@@ -14,16 +14,6 @@ View post 3
 View all posts
 
 
-### List Posts Visible to Current Author [GET]
-curl http://127.0.0.1:8000/api/author/posts
-
-
-+ Request (application/json)
-
-Get services/author/posts
-
-
-+ Response 201 (application/json)
 
 
 
