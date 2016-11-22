@@ -8,7 +8,7 @@ You can view the api in the browser by running server and going to localhost/api
 Endpoints not prefixed yet - use service/api instead of service
 
 
-Partially Implemented Endpoints:
+Implemented Endpoints:
 
 
 http://127.0.0.1:8000/api/posts/3/comments
