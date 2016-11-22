@@ -1,10 +1,10 @@
-### [GET] http://service/friends/<authorid>
+### [GET] http://service/friends/{authorid}
 
 a reponse if friends or not
 
 + Request (application/json)
 
-    GET http://service/friends/<authorid>
+    GET http://service/friends/{authorid}
 
 + Response 201 (application/json)
 
@@ -18,14 +18,14 @@ a reponse if friends or not
 		}
 
 		
-### [GET] http://service/friends/<authorid1>/<authorid2>
+### [GET] http://service/friends/{authorid1}/{authorid2}
 
 Ask if 2 authors are friends
 
 + Request (application/json)
 
 
-	GET http://service/friends/<authorid1>/<authorid2>
+	GET http://service/friends/{authorid1}/{authorid2}
 
 where authorid1 = de305d54-75b4-431b-adb2-eb6b9e546013
 where authorid2 = ae345d54-75b4-431b-adb2-fb6b9e547891
@@ -42,13 +42,13 @@ where authorid2 = ae345d54-75b4-431b-adb2-fb6b9e547891
 				"friends": true
 		}
 
-### [POST] http://service/friends/<authorid>
+### [POST] http://service/friends/{authorid}
 
 Ask a service if anyone in the list is a friend
 
 + Request (application/json)		
 	
-	POST to http://service/friends/<authorid>
+	POST to http://service/friends/{authorid}
 		{
 			"query":"friends",
 			"author":"<authorid>",
