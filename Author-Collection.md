@@ -17,3 +17,39 @@ To get a specific user's JSON, make a get request to api/user ie. curl http://12
 
 To add user, POST JSON to api/users/ ie. curl -X POST http://127.0.0.1:8000/api/author/ -d '{"username":"xxz", "email":"xx@x.ca"}' -H "Content-Type: application/json"
 
+### [GET] http://service/author/{AuthorID}<authorid>
+
+
+Profile API calls
+Enables viewing of foreign author's profiles
+
++ Request (application/json)
+
+GET http://service/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e
+Enables viewing of foreign author's profiles
+
+
+
++ Response (application/json)
+	{
+  	"id":"9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+  	"host":"http://127.0.0.1:5454/",
+ 	 "displayName":"Lara",
+ 	 "url":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+  	"friends": [
+ 	   {
+ 	     "id":"8d919f29c12e8f97bcbbd34cc908f19ab9496989",
+ 	     "host":"http://127.0.0.1:5454/",
+ 	     "displayName":"Greg",
+  	    "url": "http://127.0.0.1:5454/author/8d919f29c12e8f97bcbbd34cc908f19ab9496989"
+	    }
+ 	 ],
+
+	  # Optional attributes
+ 	 "githubUsername": "lara",
+ 	 "firstName": "Lara",
+	  "lastName": "Smith",
+	  "email": "lara@lara.com",
+ 	 "bio": "Hi, I'm Lara"
+	}
+
