@@ -1,9 +1,13 @@
-### GET http://service/friends/<authorid>[GET]
+### [GET] http://service/friends/<authorid>
 
 a reponse if friends or not
+
 + Request (application/json)
-ask a service GET http://service/friends/<authorid>
+
+    GET http://service/friends/<authorid>
+
 + Response 201 (application/json)
+
 		{
 			"query":"friends",
 			# Array of Author UUIDs
