@@ -26,12 +26,12 @@ Enables viewing of foreign author's profiles
 + Request (application/json)
 
 GET http://service/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e
-Enables viewing of foreign author's profiles
 
 
 
 + Response (application/json)
-	{
+	
+     {
   	"id":"9de17f29c12e8f97bcbbd34cc908f1baba40658e",
   	"host":"http://127.0.0.1:5454/",
  	 "displayName":"Lara",
