@@ -72,7 +72,9 @@ Get service/author/{AuthorID}/posts
 
 
 
-### List all Visible Posts by an Author[GET]
+### [GET] http://service/author/{AUTHOR_ID}/posts
+
+List all Visible Posts by an Author
 curl http://127.0.0.1:8000/api/author/{authorid}/posts
 
 
