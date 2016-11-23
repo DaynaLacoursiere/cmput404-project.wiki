@@ -1,22 +1,3 @@
-Get:
- + Endpoint posts/3/comments
-
-View comments of the post with id 3
-
-
- + Endpoint posts/3
-
-View post 3
-
-
- + Endpoint posts
-
-View all posts
-
-
-
-
-
 ### [GET] http://service/posts
 List All Posts marked Public 
 curl http://127.0.0.1:8000/api/posts
@@ -76,48 +57,57 @@ Get services/posts
 
 ### [GET] http://service/posts/{POST_ID}
 
+List a Single Post
+
+
++ Request (application/json)
+
+        GET /api/posts/40a701b6-6aa6-4991-89b9-63315b0a01ff
+
+
++ Response 201 (application/json)
+		{
+		"id": "40a701b6-6aa6-4991-89b9-63315b0a01ff",
+		"title": "this shit",
+		"source": "squirespace",
+		"origin": "squirespace",
+		"description": "this is a post",
+		"contentType": "text/plain",
+		"author": 33,
+		"content": "fuck"
+		}
+
+
+### [GET] http://service/posts/{POST_ID}/comments
+
 List a Single Post and its comments
 
 
 
 + Request (application/json)
 
-    GET /api/posts/40a701b6-6aa6-4991-89b9-63315b0a01ff/comments
+        GET /api/posts/40a701b6-6aa6-4991-89b9-63315b0a01ff/comments
 
 
 + Response 201 (application/json)
-    { 
-    "id": "40a701b6-6aa6-4991-89b9-63315b0a01ff",
-    "title": "this shit",
-    "source": "squirespace",
-    "origin": "squirespace",
-    "description": "this is a post",
-    "contentType": "text/plain",
-    "author": {
-        "id": "cb7557db-412a-4e95-8dce-432c2aed3098",
-        "host": "squirespace",
-        "displayName": "aedan",
-        "url": "http://aedan.pythonanywhere.com",
-        "github": ""
-    },
-    "content": "This is the content",
-    "comments": []
-    }
+		{ 
+		"id": "40a701b6-6aa6-4991-89b9-63315b0a01ff",
+		"title": "this shit",
+		"source": "squirespace",
+		"origin": "squirespace",
+		"description": "this is a post",
+		"contentType": "text/plain",
+		"author": {
+		"id": "cb7557db-412a-4e95-8dce-432c2aed3098",
+		"host": "squirespace",
+		"displayName": "aedan",
+		"url": "http://aedan.pythonanywhere.com",
+		"github": ""
+		},
+		"content": "This is the content",
+		"comments": []
+		}
 
-
-
-### [GET] http://service/posts/{POST_ID}/comments
-
-List a Single Post with Access to Comments
-curl http://127.0.0.1:8000/api/posts/3
-
-
-+ Request (application/json)
-
-Get services/posts/{PostID}
-
-
-+ Response 201 (application/json)
 
 
 ### [POST] http://service/posts/{POST_ID}/comments
