@@ -55,7 +55,7 @@ curl http://127.0.0.1:8000/api/posts
 
 ### [GET] http://service/posts/{POST_ID}
 
-       List a Single Post
+List a Single Post
 
 
 + Request (application/json)
@@ -68,7 +68,7 @@ curl http://127.0.0.1:8000/api/posts
 
 		{
 		"id": "40a701b6-6aa6-4991-89b9-63315b0a01ff",
-		"title": "this shit",
+		"title": "this stuff",
 		"source": "squirespace",
 		"origin": "squirespace",
 		"description": "this is a post",
@@ -94,7 +94,7 @@ List a Single Post and its comments
 
 		{ 
 		"id": "40a701b6-6aa6-4991-89b9-63315b0a01ff",
-		"title": "this shit",
+		"title": "this stuff",
 		"source": "squirespace",
 		"origin": "squirespace",
 		"description": "this is a post",
@@ -115,21 +115,21 @@ List a Single Post and its comments
 ### [POST] http://service/posts/{POST_ID}/comments
 + Request (application/json)
 
-Post services/posts/{PostID}
+		Post services/posts/{PostID}
 
 
 + Response 200 OK (application/json)
 
-    {
+    	{
 	    "query": "addComment",
             "success":true,
             "message":"Comment Added"
-    }
+    	}
 
 + Response 403 Forbidden (application/json)
 
-    {
+    	{
 	    "query": "addComment",
             "success":false,
             "message":"Comment Added"
-    }
+    	}
