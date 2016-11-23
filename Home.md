@@ -11,11 +11,11 @@ Endpoints not prefixed yet - use service/api instead of service
 Implemented Endpoints:
 
 
-http://127.0.0.1:8000/api/posts/3/comments
+http://127.0.0.1:8000/api/posts/{uuid}/comments
 
 http://127.0.0.1:8000/api/posts/
 
-http://127.0.0.1:8000/api/author/2
+http://127.0.0.1:8000/api/author/{uuid}
 
 http://127.0.0.1:8000/api/posts/{POST_ID}/comments
 
