@@ -8,7 +8,7 @@ You can view the api in the browser by running server and going to localhost/api
 Endpoints not prefixed yet - use service/api instead of service
 
 
-Implemented Endpoints:
+Endpoints (For description, view links in sidebar):
 
 
 http://127.0.0.1:8000/api/posts/{uuid}/comments
@@ -21,11 +21,6 @@ http://127.0.0.1:8000/api/posts/{POST_ID}/comments
 
 http://127.0.0.1:8000/api/author/{AuthorID}/posts
 
-
-
-
-Unimplemented Endpoints:
-
 http://127.0.0.1:8000/api/friends/{authorid}
 
 http://127.0.0.1:8000/api/friends/{authorid1}/{authorid2}
@@ -35,7 +30,5 @@ http://127.0.0.1:8000/api/friends/{authorid} [POST]
 http://127.0.0.1:8000/api/friendrequest  [POST]
 
 http://127.0.0.1:8000/api/posts/{POST_ID}/comments [POST]
-
-Implemented Endpoints not in ExampleJSON
 
 http://127.0.0.1:8000/api/author/
