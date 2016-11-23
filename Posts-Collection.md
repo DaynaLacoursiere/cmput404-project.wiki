@@ -4,7 +4,7 @@ curl http://127.0.0.1:8000/api/posts
 
 + Request (application/json)
 
-     Get services/posts
+     GET /api/posts/
 
 
 + Response 201 (application/json)
@@ -55,7 +55,7 @@ curl http://127.0.0.1:8000/api/posts
 
 ### [GET] http://service/posts/{POST_ID}
 
-List a Single Post
+       List a Single Post
 
 
 + Request (application/json)
