@@ -76,17 +76,33 @@ Get services/posts
 
 ### [GET] http://service/posts/{POST_ID}
 
-List a Single Post 
-curl http://127.0.0.1:8000/api/posts/3
+List a Single Post and its comments
+
 
 
 + Request (application/json)
 
-Get service/author/{AUTHOR_ID}/posts
+    GET /api/posts/40a701b6-6aa6-4991-89b9-63315b0a01ff/comments
 
 
 + Response 201 (application/json)
-
+    { 
+    "id": "40a701b6-6aa6-4991-89b9-63315b0a01ff",
+    "title": "this shit",
+    "source": "squirespace",
+    "origin": "squirespace",
+    "description": "this is a post",
+    "contentType": "text/plain",
+    "author": {
+        "id": "cb7557db-412a-4e95-8dce-432c2aed3098",
+        "host": "squirespace",
+        "displayName": "aedan",
+        "url": "http://aedan.pythonanywhere.com",
+        "github": ""
+    },
+    "content": "This is the content",
+    "comments": []
+    }
 
 
 
