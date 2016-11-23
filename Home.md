@@ -21,7 +21,7 @@ http://127.0.0.1:8000/api/posts/{POST_ID}/comments
 
 http://127.0.0.1:8000/api/author/{AuthorID}/posts
 
-http://127.0.0.1:8000/api/author/posts
+
 
 
 Unimplemented Endpoints:
