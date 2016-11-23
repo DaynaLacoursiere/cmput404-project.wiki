@@ -49,7 +49,7 @@ curl http://127.0.0.1:8000/api/author/posts
 Get service/author/{AuthorID}/posts
 
 
-+ Response 201 (application/json)
++ Response 200 (application/json)
 
 
 
@@ -63,7 +63,31 @@ curl http://127.0.0.1:8000/api/author/{authorid}/posts
 
 + Request (application/json)
 
-service/author/{AUTHOR_ID}/posts
+		GET /api/author/617948f0-1910-4205-b067-d2056818668e/posts
 
 
-+ Response 201 (application/json)
++ Response 200 (application/json)
+HTTP 200 OK
+Allow: GET, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+		[
+		    {
+		        "id": "6bd934d8-c531-4a25-ab85-baf582083774",
+		        "title": "dsopel has a new PushEvent.",
+		        "source": "squirespace",
+		        "origin": "squirespace",
+		        "description": "this is a post",
+		        "contentType": "text/plain",
+		        "author": {
+		            "id": "617948f0-1910-4205-b067-d2056818668e",
+		            "host": "squirespace",
+		            "displayName": "daniel",
+		            "url": "http://aedan.pythonanywhere.com",
+		            "github": ""
+		        },
+		        "content": "dsopel pushed 1 commit(s) to DaynaLacoursiere/cmput404-project.",
+		        "comments": []
+		    }
+		]
