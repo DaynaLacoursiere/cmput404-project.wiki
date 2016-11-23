@@ -4,7 +4,7 @@ curl http://127.0.0.1:8000/api/posts
 
 + Request (application/json)
 
-Get services/posts
+     Get services/posts
 
 
 + Response 201 (application/json)
@@ -53,8 +53,6 @@ Get services/posts
 
 
 
-+ Response 201 (application/json)
-
 ### [GET] http://service/posts/{POST_ID}
 
 List a Single Post
@@ -66,6 +64,8 @@ List a Single Post
 
 
 + Response 201 (application/json)
+
+
 		{
 		"id": "40a701b6-6aa6-4991-89b9-63315b0a01ff",
 		"title": "this shit",
@@ -74,7 +74,7 @@ List a Single Post
 		"description": "this is a post",
 		"contentType": "text/plain",
 		"author": 33,
-		"content": "fuck"
+		"content": "this is content"
 		}
 
 
@@ -90,6 +90,8 @@ List a Single Post and its comments
 
 
 + Response 201 (application/json)
+
+
 		{ 
 		"id": "40a701b6-6aa6-4991-89b9-63315b0a01ff",
 		"title": "this shit",
