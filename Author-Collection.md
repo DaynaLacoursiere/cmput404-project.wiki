@@ -24,17 +24,17 @@ Enables viewing of foreign author's profiles
 
 + Request (application/json)
 
-GET /api/author/617948f0-1910-4205-b067-d2056818668e
+		GET /api/author/617948f0-1910-4205-b067-d2056818668e
 
 + Response (application/json)
 	
-	{
-	    "id": "617948f0-1910-4205-b067-d2056818668e",
-	    "host": "squirespace",
-	    "displayName": "daniel",
-	    "url": "http://aedan.pythonanywhere.com",
-	    "github": ""
-	}
+		{
+		    "id": "617948f0-1910-4205-b067-d2056818668e",
+		    "host": "squirespace",
+		    "displayName": "daniel",
+		    "url": "http://aedan.pythonanywhere.com",
+		    "github": ""
+		}
 
 
 ### [GET] http://service/author/posts
