@@ -512,23 +512,5 @@ Vary: Accept
             "authors": []
         }
 
-#H1 Are These Two Users Friends
 
-
-
-        GET /api/friends/33/35/
-
-        HTTP 200 OK
-        Allow: GET, HEAD, OPTIONS
-        Content-Type: application/json
-        Vary: Accept
-
-        {
-            "query": "friends",
-            "friends": false,
-            "authors": [
-                "cb7557db-412a-4e95-8dce-432c2aed3098",
-                "faf9310a-4e13-4a16-97db-01c462fa7e9d"
-            ]
-        }
 
