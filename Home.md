@@ -1,5 +1,5 @@
 
-[[GET] /api/posts/](### [GET] /api/posts/)
+[### GET /api/posts/](GET /api/posts/)
 
 
 # SquireSpace
