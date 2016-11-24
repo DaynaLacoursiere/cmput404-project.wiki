@@ -229,9 +229,6 @@ GET /api/posts/789f5958-e0e1-4a66-93b2-596562e98c56/
 
             http://127.0.0.1:8000/post/e96e3031-9468-4311-80e7-b8ac22ea1842/
 
-
-# GET /api/author/
-
 HTTP 200 OK
 Allow: GET, POST, DELETE, HEAD, OPTIONS
 Content-Type: application/json
@@ -498,19 +495,6 @@ Vary: Accept
         ]
 
 
-        Users Friends
-
-        GET /api/friends/35/
-
-        HTTP 200 OK
-        Allow: GET, HEAD, OPTIONS
-        Content-Type: application/json
-        Vary: Accept
-
-        {
-            "query": "friends",
-            "authors": []
-        }
 
 
 
