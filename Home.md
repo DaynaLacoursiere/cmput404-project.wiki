@@ -7,26 +7,40 @@ Pagination and some serializer fields are not implemented. Placeholder values ar
 ##Implemented 
 
 ###Authors Collection
+
 http://127.0.0.1:8000/api/author/cb7557db-412a-4e95-8dce-432c2aed3098/posts
+
 http://127.0.0.1:8000/api/author/posts  posts that are visible to the currently authenticated user
+
 http://127.0.0.1:8000/api/author/cb7557db-412a-4e95-8dce-432c2aed3098
+
 http://127.0.0.1:8000/api/author/    all users (not in ExampleJSON)
+
 [POST]http://127.0.0.1:8000/api/author/ add user (not in ExampleJSON)
 
 
 ###Friends Collection
+
 http://127.0.0.1:8000/api/friends/35/   id instead of uuid
+
 http://127.0.0.1:8000/api/friends/35/31/
 
 ###Posts Collection
+
 http://127.0.0.1:8000/api/posts/  
+
 http://127.0.0.1:8000/api/posts/789f5958-e0e1-4a66-93b2-596562e98c56
+
 http://127.0.0.1:8000/api/posts/789f5958-e0e1-4a66-93b2-596562e98c56/comments
 
 ##Unimplemented
+
 [POST] http://127.0.0.1:8000/api/posts/789f5958-e0e1-4a66-93b2-596562e98c56/comments  add a comment to a post on Squirespace
+
 POST to http://service/friends/<authorid> # ask a service if anyone in the list is a friend
+
 to make a friend request, POST to http://service/friendrequest
+
 
 
 
