@@ -1,4 +1,4 @@
-[GET /api/posts/]
+[GET /api/posts/](link)
 
 
 
