@@ -1,4 +1,7 @@
 
+[[GET] /api/posts/](### [GET] /api/posts/)
+
+
 # SquireSpace
 
 You can view the api in the browser by running server and going to localhost/api/{endpoint}
