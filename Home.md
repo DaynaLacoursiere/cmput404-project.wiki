@@ -2,7 +2,7 @@ Prefix all links with api.
 
 
 # SquireSpace Endpoints
-GET /posts/
+[GET /posts/](#allposts)
 
 
 
@@ -38,7 +38,7 @@ http://127.0.0.1:8000/api/author/
 
 
 
-### [GET] /api/posts/
+### [GET] /api/posts/<a name="allposts"></a>
 
 
 + Request (application/json)
