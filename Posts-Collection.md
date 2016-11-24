@@ -136,11 +136,11 @@ List a Single Post and its comments
 
 
 
-    Request (application/json)
++ Request (application/json)
 
         GET /api/posts/
 
-    Response 200 OK
++ Response 200 OK
 
         HTTP 200 OK
         Allow: GET, HEAD, OPTIONS
@@ -156,11 +156,11 @@ List a Single Post and its comments
             "previous": "previous"
         } 
 
-    Request (application/json)
++ Request (application/json)
 
         GET /api/posts/
 
-    Response 200 OK
++ Response 200 OK
 
         HTTP 200 OK
         Allow: GET, HEAD, OPTIONS
@@ -240,7 +240,7 @@ List a Single Post and its comments
 
         http://127.0.0.1:8000/api/posts/
 
-        GET /api/posts/
++ GET /api/posts/
 
         HTTP 200 OK
         Allow: GET, HEAD, OPTIONS
@@ -256,7 +256,7 @@ List a Single Post and its comments
             "previous": "previous"
         }
 
-GET /api/posts/789f5958-e0e1-4a66-93b2-596562e98c56/
++ GET /api/posts/789f5958-e0e1-4a66-93b2-596562e98c56/
 
         HTTP 200 OK
         Allow: GET, HEAD, OPTIONS
