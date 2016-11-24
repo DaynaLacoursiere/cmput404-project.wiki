@@ -1,14 +1,14 @@
-[GET /api/posts/](link)
+Prefix all links with api.
 
 
+# SquireSpace Endpoints
+GET /posts/
 
-# SquireSpace
 
-You can view the api in the browser by running server and going to localhost/api/{endpoint}
 
 [ExampleJSON] (https://github.com/abramhindle/CMPUT404-project-socialdistribution/blob/master/example-article.json)
 
-Endpoints not prefixed yet - use service/api instead of service
+
 
 
 Endpoints (For description, view links in sidebar):
