@@ -1,5 +1,5 @@
-##GET /api/posts/
-[GET /api/posts/](##GET /api/posts/)
+[GET /api/posts/]
+
 
 
 # SquireSpace
@@ -43,10 +43,36 @@ http://127.0.0.1:8000/api/author/
 
 + Request (application/json)
 
-        GET /api/posts/
+            GET /api/posts/
 
 
-+ Response 201 (application/json)
++ Response 200 OK
+            
+            HTTP 200 OK
+            Allow: GET, HEAD, OPTIONS
+            Content-Type: application/json
+            Vary: Accept
+
+            {
+                "count": "1000",
+                "posts": [],
+                "next": "nextpage.com",
+                "query": "posts",
+                "size": "10",
+                "previous": "previous"
+            } 
+
+
+
+### [GET] /api/posts/
+
+
++ Request (application/json)
+
+            GET /api/posts/
+
+
++ Response 200 OK
             
             HTTP 200 OK
             Allow: GET, HEAD, OPTIONS
