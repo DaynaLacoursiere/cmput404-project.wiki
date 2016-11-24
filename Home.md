@@ -16,8 +16,6 @@ http://127.0.0.1:8000/api/author/cb7557db-412a-4e95-8dce-432c2aed3098
 
 http://127.0.0.1:8000/api/author/    all users (not in ExampleJSON)
 
-[POST]http://127.0.0.1:8000/api/author/ add user (not in ExampleJSON)
-
 
 ###Friends Collection
 
