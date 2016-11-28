@@ -1,3 +1,5 @@
+https://github.com/abramhindle/CMPUT404-project-socialdistribution/blob/master/example-article.json
+
 #Squirespace Endpoints (Basic Auth)
 
 ##[/author](https://github.com/DaynaLacoursiere/cmput404-project/wiki/author)  
