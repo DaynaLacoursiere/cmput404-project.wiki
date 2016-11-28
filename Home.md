@@ -1,5 +1,11 @@
 [ExampleJSON] (https://github.com/abramhindle/CMPUT404-project-socialdistribution/blob/master/example-article.json)
 
+#Squirespace Endpoints
+
+[/posts/](https://github.com/DaynaLacoursiere/cmput404-project/wiki/POSTS)  http://aedan.pythonanywhere.com/posts
+
+
+
 Pagination and some serializer fields are not implemented. Placeholder values are used.
 
 #Squirespace Endpoints (Basic Auth, endpoints prefixed with api/)
