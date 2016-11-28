@@ -1,4 +1,4 @@
-### [GET] http://aedan.pythonanywhere.com/posts/{POST_ID}
+### [GET] service/posts/08a690f1-1a7b-44e9-abf8-d28c84f16713
 Access to a single post with id = {POST_ID}
 
 
