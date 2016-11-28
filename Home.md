@@ -1,6 +1,6 @@
 #Squirespace Endpoints
 
-##[/posts/](https://github.com/DaynaLacoursiere/cmput404-project/wiki/posts) 
+##[/posts/](https://github.com/DaynaLacoursiere/cmput404-project/wiki/posts  
 
 List all public posts.
 
@@ -12,6 +12,17 @@ http://aedan.pythonanywhere.com/posts
 Access to a single post with id = {POST_ID}
 
 http://aedan.pythonanywhere.com/posts/08a690f1-1a7b-44e9-abf8-d28c84f16713
+
+##[/posts/{POST_ID}/comments](https://github.com/DaynaLacoursiere/cmput404-project/wiki/posts%7Cpostid%7Ccomments)  
+
+Access to a single post with id = {POST_ID} and its comments
+
+http://aedan.pythonanywhere.com/posts/08a690f1-1a7b-44e9-abf8-d28c84f16713
+
+
+
+
+
 
 
 Pagination and some serializer fields are not implemented. Placeholder values are used.
