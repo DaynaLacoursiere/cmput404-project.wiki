@@ -4,7 +4,7 @@ Get an array of an author's friends.
 
 + Request 
 
-		GET /57a9c3ce-122e-4906-9a2f-dd33e2041296/
+		GET /friends/57a9c3ce-122e-4906-9a2f-dd33e2041296/
 
 + Response 200 (application/json)
 
