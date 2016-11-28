@@ -1,6 +1,6 @@
 #Squirespace Endpoints
 
-##[/posts/](https://github.com/DaynaLacoursiere/cmput404-project/wiki/posts)
+##[/posts/](https://github.com/DaynaLacoursiere/cmput404-project/wiki/posts)  
 
 List all public posts.
 
@@ -19,8 +19,23 @@ Access to a single post with id = {POST_ID} and its comments
 
 http://aedan.pythonanywhere.com/posts/08a690f1-1a7b-44e9-abf8-d28c84f16713
 
+##[/author/{AUTHOR_ID}](https://github.com/DaynaLacoursiere/cmput404-project/wiki/author%7Cauthorid)  
 
+View profile of an author.
 
+http://aedan.pythonanywhere.com/author/7e2eec58-8b5d-4cc3-a210-a562ce60cc27
+
+##[/author/{AUTHOR_ID}/posts](https://github.com/DaynaLacoursiere/cmput404-project/wiki/author%7Cauthorid%7Cposts)  
+
+Access to all visible posts written by an author.
+
+http://aedan.pythonanywhere.com/author/7e2eec58-8b5d-4cc3-a210-a562ce60cc27/posts
+
+##[/author/posts](https://github.com/DaynaLacoursiere/cmput404-project/wiki/author%7Cposts)  
+
+Access to all visible posts to the currently logged in user.
+
+http://aedan.pythonanywhere.com/author/posts
 
 
 
