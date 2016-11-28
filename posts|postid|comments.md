@@ -1,4 +1,4 @@
-### [GET] http://aedan.pythonanywhere.com/posts/{POST_ID}/comments
+### [GET] service/posts/{POST_ID}/comments
 Access to a single post with id = {POST_ID} and its comments.
 
 
