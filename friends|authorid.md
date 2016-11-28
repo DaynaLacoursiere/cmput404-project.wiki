@@ -1,10 +1,11 @@
 ### [GET] service/friends/{authorid}
-Get an array of an author's friends.
+
+Are These Two Users Friends? Returns answer in friends field.
 
 
 + Request 
 
-		GET /friends/57a9c3ce-122e-4906-9a2f-dd33e2041296/
+		GET /friends/57a9c3ce-122e-4906-9a2f-dd33e2041296/34177845-4c5d-4c9c-a05e-b2ce098ad500/
 
 + Response 200 (application/json)
 
@@ -14,10 +15,10 @@ Get an array of an author's friends.
 		Vary: Accept
 
 		{
-		    "query":"friends",
-		    # Array of Author UUIDs
-		    "authors":[
-		        "de305d54-75b4-431b-adb2-eb6b9e546013",
-		        "ae345d54-75b4-431b-adb2-fb6b9e547891"
+		    "query": "friends",
+		    "friends": false,
+		    "authors": [
+		        "57a9c3ce-122e-4906-9a2f-dd33e2041296",
+		        "34177845-4c5d-4c9c-a05e-b2ce098ad500"
 		    ]
 		}
