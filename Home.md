@@ -78,8 +78,3 @@ add a comment to a post on Squirespace
 ##[[POST]/friends/<authorid>](https://github.com/DaynaLacoursiere/cmput404-project/wiki/friends%7Cauthorid-%5BPOST%5D)  
 
 Ask a service if anyone in the list is a friend. Needed for foaf calls.
-
-
-
-
-https://github.com/abramhindle/CMPUT404-project-socialdistribution/blob/master/example-article.json
