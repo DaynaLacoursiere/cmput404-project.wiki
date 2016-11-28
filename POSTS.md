@@ -9,6 +9,7 @@ Get a list of public posts.
 
 
 + Response 200 (application/json)
+
 		HTTP 200 OK
 		Allow: GET, HEAD, OPTIONS
 		Content-Type: application/json
