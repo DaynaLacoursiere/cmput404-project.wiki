@@ -82,6 +82,7 @@ Ask a service if anyone in the list is a friend. Needed for foaf calls.
 #Basic Authentication is Used
 
 Unauthorized Response:
+
 		HTTP 401 Unauthorized
 		Allow: GET, HEAD, OPTIONS
 		Content-Type: application/json
