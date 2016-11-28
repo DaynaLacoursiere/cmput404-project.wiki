@@ -52,7 +52,7 @@ Get an array of an author's friends.
 
 http://aedan.pythonanywhere.com/friends/57a9c3ce-122e-4906-9a2f-dd33e2041296
 
-##[[/friends/{authorid}/{authorid}]](https://github.com/DaynaLacoursiere/cmput404-project/wiki/friends%7Cauthorid%7Cauthorid)  
+##[/friends/{authorid}/{authorid}](https://github.com/DaynaLacoursiere/cmput404-project/wiki/friends%7Cauthorid%7Cauthorid)  
 
 Are these two users friends? Returns answer in friends field.
 
@@ -60,7 +60,7 @@ http://aedan.pythonanywhere.com/friends/57a9c3ce-122e-4906-9a2f-dd33e2041296/341
 
 
 
-##[[POST]/friendrequest](https://github.com/DaynaLacoursiere/cmput404-project/wiki/friends%7Cauthorid%7Cauthorid)  
+##[[POST]/friendrequest](https://github.com/DaynaLacoursiere/cmput404-project/wiki/friendrequest-%5BPOST%5D)  
 
 make a friend request
 
