@@ -1,4 +1,4 @@
-### [GET] http://aedan.pythonanywhere.com/posts
+### [GET] service/posts
 
 Get a list of public posts. Pagination is not implemented and placeholders are used for page counts.
 
