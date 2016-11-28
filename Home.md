@@ -1,5 +1,11 @@
 #Squirespace Endpoints (Basic Auth)
 
+##[/author](https://github.com/DaynaLacoursiere/cmput404-project/wiki/author)  
+
+Get a list of users
+
+http://aedan.pythonanywhere.com/author/posts
+
 ##[/author/posts](https://github.com/DaynaLacoursiere/cmput404-project/wiki/author%7Cposts)  
 
 Access to all visible posts to the currently logged in user.
