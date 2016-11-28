@@ -94,6 +94,6 @@ Unauthorized Response:
 		}
 
 
-#Example [POST] Curl
 
-		curl --user aedan:password -X POST http://127.0.0.1:8000/posts/49953975-b4b1-43d2-aadd-36cb5b4c7d88/comments -d '{"comment":"xxz2"}' -H "Content-Type: application/json"    
+
+
