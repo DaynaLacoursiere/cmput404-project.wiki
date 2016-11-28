@@ -1,4 +1,4 @@
-### [GET] http://service/author/{AUTHOR_ID}/posts
+### [GET] http://www.pythonanywhere.com/author/{AUTHOR_ID}/posts
 Access to all visible posts by an author.
 
 
