@@ -10,10 +10,10 @@ Get a list of public posts. Pagination is not implemented and placeholders are u
 
 + Response 200 (application/json)
 
-HTTP 200 OK
-Allow: GET, HEAD, OPTIONS
-Content-Type: application/json
-Vary: Accept
+		HTTP 200 OK
+		Allow: GET, HEAD, OPTIONS
+		Content-Type: application/json
+		Vary: Accept
 
 		{
 		"count": "1000",
