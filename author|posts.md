@@ -7,7 +7,9 @@ Access to all visible posts to the currently logged in user.
 		GET /author/posts
 
 + Response 200 (application/json)
-{
+
+
+        {
             "count": 11,
             "posts": [
                 {
