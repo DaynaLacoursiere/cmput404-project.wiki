@@ -2,7 +2,10 @@
 
 #Squirespace Endpoints
 
-[/posts/](https://github.com/DaynaLacoursiere/cmput404-project/wiki/POSTS)  http://aedan.pythonanywhere.com/posts
+##[/posts/](https://github.com/DaynaLacoursiere/cmput404-project/wiki/POSTS)  
+
+List all public posts.
+http://aedan.pythonanywhere.com/posts
 
 
 
