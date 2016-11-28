@@ -4,7 +4,7 @@
 
 Get a list of users
 
-http://aedan.pythonanywhere.com/author/posts
+http://aedan.pythonanywhere.com/author/
 
 ##[/author/posts](https://github.com/DaynaLacoursiere/cmput404-project/wiki/author%7Cposts)  
 
