@@ -1,4 +1,4 @@
-#Squirespace Endpoints (Basic Auth)
+#Squirespace Endpoints 
 
 ##[/author](https://github.com/DaynaLacoursiere/cmput404-project/wiki/author)  
 
@@ -78,3 +78,16 @@ add a comment to a post on Squirespace
 ##[[POST]/friends/<authorid>](https://github.com/DaynaLacoursiere/cmput404-project/wiki/friends%7Cauthorid-%5BPOST%5D)  
 
 Ask a service if anyone in the list is a friend. Needed for foaf calls.
+
+#Basic Authentication is Used
+
+Unauthorized Response:
+		HTTP 401 Unauthorized
+		Allow: GET, HEAD, OPTIONS
+		Content-Type: application/json
+		Vary: Accept
+		WWW-Authenticate: Basic realm="api"
+
+		{
+		    "detail": "Authentication credentials were not provided."
+		}
