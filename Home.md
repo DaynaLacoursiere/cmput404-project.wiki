@@ -1,6 +1,6 @@
 #Squirespace Endpoints
 
-##[/posts/](https://github.com/DaynaLacoursiere/cmput404-project/wiki/posts  
+##[/posts/](https://github.com/DaynaLacoursiere/cmput404-project/wiki/posts)
 
 List all public posts.
 
