@@ -1,4 +1,4 @@
-### [GET] http://aedan.pythonanwhere.com/posts
+### [GET] http://aedan.pythonanywhere.com/posts
 
 Get a list of public posts.
 
