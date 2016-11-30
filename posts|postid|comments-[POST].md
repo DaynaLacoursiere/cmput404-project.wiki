@@ -10,7 +10,7 @@ Creates a comment to a post on Squirespace.
             "comments":{
                 "author":{
 
-                   "id":"742a844d-4acf-4706-a13e-f66c35fec2a0",
+                   "id":"57a29b30-4a12-4bdf-963d-e65b83ba47ad",
                    "host":"http://127.0.0.1:5454/",
                    "displayName":"Greg Johnson",
 
