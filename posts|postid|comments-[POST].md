@@ -7,7 +7,7 @@ Creates a comment to a post on Squirespace.
         {
             "query": "addComment",
             "post":"http://whereitcamefrom.com/posts/zzzzz",
-            "comments":{
+            "comment":{
                 "author":{
 
                    "id":"57a29b30-4a12-4bdf-963d-e65b83ba47ad",
